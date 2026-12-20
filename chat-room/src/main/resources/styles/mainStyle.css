@@ -1,0 +1,21 @@
+#root {
+  -fx-background-color: linear-gradient(to bottom, #fbf7c4, #e8d80a);
+}
+
+#mainTitle {
+  -fx-font-size: 26px;
+  -fx-fill: #cc1010;
+}
+
+.mainButton {
+  -fx-background-color: #8b5a2b;
+  -fx-text-fill: white;
+}
+
+#messageLabel {
+  -fx-text-fill: #cc1010;
+}
+
+#nameLabel {
+  -fx-font-size: 22px;
+}

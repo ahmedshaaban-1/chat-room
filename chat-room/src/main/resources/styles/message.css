@@ -1,0 +1,78 @@
+/* ===== Chat area background ===== */
+.scroll-pane > .viewport {
+  -fx-background-color: #e6f7f7;
+}
+
+#messagesBox {
+  -fx-background-color: #e6f7f7;
+}
+
+/* ===== One message ===== */
+.message-container {
+  -fx-padding: 5px 10px;
+  -fx-alignment: center-left;
+  -fx-max-width: Infinity;
+}
+
+.message-bubble {
+  -fx-padding: 0;
+  -fx-spacing: 4px;
+  -fx-max-width: 420px;
+  -fx-background-color: transparent;
+}
+
+.message-owner {
+  -fx-font-size: 12px;
+  -fx-font-weight: normal;
+  -fx-text-fill: #333333;
+  -fx-padding: 0 4px 2px 4px;
+}
+
+.message-row {
+  -fx-padding: 0;
+  -fx-spacing: 6px;
+  -fx-alignment: center-left;
+  -fx-max-width: USE_PREF_SIZE;
+}
+
+.message-text {
+  -fx-font-size: 14px;
+  -fx-text-fill: #333333;
+  -fx-padding: 6px 12px;
+  -fx-background-radius: 12px;
+}
+
+/* ===== Received message (left, pink) ===== */
+.received-message {
+  -fx-alignment: center-left;
+}
+
+.received-message .message-bubble {
+  -fx-alignment: center-left;
+}
+
+.received-message .message-owner {
+  -fx-alignment: center-left;
+}
+
+.received-message .message-text {
+  -fx-background-color: #fce4f8;
+}
+
+/* ===== Sent message (right, white) ===== */
+.sent-message {
+  -fx-alignment: center-right;
+}
+
+.sent-message .message-bubble {
+  -fx-alignment: center-right;
+}
+
+.sent-message .message-owner {
+  -fx-alignment: center-right;
+  -fx-max-width: Infinity;
+}
+
+.sent-message .message-text {
+  -fx-background-color: #ffffff;
+}

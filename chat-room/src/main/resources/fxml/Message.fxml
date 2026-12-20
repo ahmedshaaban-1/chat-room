@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox fx:id="messageContainer" fx:controller="gov.iti.jets.MessageController" styleClass="message-container" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+  <children>
+    <VBox fx:id="messageBubble" styleClass="message-bubble" spacing="6.0">
+      <Label fx:id="messageOwner" styleClass="message-owner"/>
+      <HBox fx:id="messageRow" styleClass="message-row" spacing="8.0">
+        <Label fx:id="messageText" styleClass="message-text" maxWidth="360.0" wrapText="true"/>
+        <ImageView fx:id="messagePicView" fitHeight="20.0" fitWidth="20.0" preserveRatio="true" pickOnBounds="true"/>
+      </HBox>
+    </VBox>
+  </children>
+</HBox>

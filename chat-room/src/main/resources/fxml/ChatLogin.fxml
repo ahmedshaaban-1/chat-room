@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<GridPane fx:id="root" fx:controller="gov.iti.jets.ChatLoginController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/27.0.1.1">
+  <columnConstraints>
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="340.0"/>
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="180.0"/>
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints minHeight="10.0" prefHeight="90.0" vgrow="SOMETIMES"/>
+    <RowConstraints minHeight="10.0" prefHeight="50.0" vgrow="SOMETIMES"/>
+    <RowConstraints minHeight="10.0" prefHeight="50.0" vgrow="SOMETIMES"/>
+    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+  </rowConstraints>
+  <padding>
+    <Insets bottom="20.0" left="30.0" right="30.0" top="20.0"/>
+  </padding>
+  <children>
+    <!-- Title -->
+    <Text fx:id="mainTitle" strokeType="OUTSIDE" strokeWidth="0.0" text="JETS Chat Room" GridPane.halignment="CENTER" GridPane.valignment="CENTER"/>
+    <!-- name Field -->
+    <TextField fx:id="nameField" prefHeight="30.0" promptText="Please Enter Your Name:" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER"/>
+    <!-- yalla Button -->
+    <Button fx:id="yallaButton" styleClass="mainButton" mnemonicParsing="false" text="Yalla!!" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="CENTER" onAction="#handleYalla"/>
+    <!-- message Label -->
+    <Label fx:id="messageLabel" GridPane.rowIndex="3"/>
+    <!-- picture View -->
+    <ImageView fx:id="picView" fitHeight="80.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.valignment="CENTER"/>
+    <!-- choose Picture Button -->
+    <Button fx:id="choosePicButton" styleClass="mainButton" mnemonicParsing="false" text="Choose Pic" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER" onAction="#handleChoosePic"/>
+  </children>
+</GridPane>
